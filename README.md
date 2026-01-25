@@ -120,9 +120,7 @@ python3 app.py
 ---
 
 ## 📹 Demo Video
-
-> Add a link to your Google Drive or YouTube demo video here  
-[🎥 Watch Demo]([(https://drive.google.com/file/d/1KCMJWrg5kOszp-tMu3WMO3MpgGJJ3eRz/view?usp=drive_link)])
+[🎥 Watch Demo] https://drive.google.com/file/d/1KCMJWrg5kOszp-tMu3WMO3MpgGJJ3eRz/view?usp=drive_link
 
 ---
 
